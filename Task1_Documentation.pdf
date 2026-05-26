@@ -1,0 +1,14 @@
+Task 1: Understanding Dataset & Data Types
+Objective:
+To understand the dataset structure and identify numerical and categorical data types.
+Methodology:
+The Titanic dataset was loaded using Pandas. The info() function was used to examine data types
+and missing values. The describe() function provided statistical insights. Numerical and categorical
+columns were identified using data type selection methods. Missing values were analyzed, and
+unique values in categorical columns were counted.
+Observations:
+The dataset contains 891 rows and 12 columns. Missing values were found in Age, Cabin, and
+Embarked columns. Numerical features include Age, Fare, and Pclass, while categorical features
+include Sex, Embarked, and Cabin.
+Conclusion:
+The dataset structure and data types were successfully analyzed.
